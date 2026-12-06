@@ -1,6 +1,20 @@
 <html>
 <body>
-<!--StartFragment--><h1><span>Système d'alerte IoT pour la détection de fumée</span></h1><h2><span>1. Présentation du projet</span></h2><p><span>Ce projet consiste à concevoir un système intelligent basé sur l'Internet des objets (IoT), capable de détecter la présence de fumée et d'envoyer une alerte à l'utilisateur.</span></p><p><span>Le système utilise un capteur MQ-2 connecté à un microcontrôleur ESP32. Les données sont transmises via Wi-Fi et MQTT vers une interface utilisateur.</span></p><h2><span>2. Objectifs</span></h2><ul><li><p><span>Détecter la présence de fumée.</span></p></li><li><p><span>Collecter les données du capteur.</span></p></li><li><p><span>Traiter les informations avec ESP32.</span></p></li><li><p><span>Transmettre les données via Wi-Fi et MQTT.</span></p></li><li><p><span>Afficher les alertes sur une interface.</span></p></li><li><p><span>Enregistrer les événements.</span></p></li></ul><h2><span>3. Architecture générale</span></h2><p><span>Capteur MQ-2 → ESP32 → Wi-Fi / MQTT → Interface utilisateur → Base de données</span></p><h2><span>4. Organisation de l'équipe</span></h2>
+<!--StartFragment--><h1><span>Système d'alerte IoT pour la détection de fumée</span></h1>
+## Informations générales
+
+| Information | Description |
+|---|---|
+| Nom du projet | Système IoT de détection de fumée |
+| Domaine | Internet des objets (IoT) |
+| Capteur | MQ-2 |
+| Carte électronique | ESP32 |
+| Communication | Wi-Fi / MQTT |
+| Nombre de membres | 3 |
+| Responsable Module 1 | Aymen |
+| Responsable Module 2 | Amine |
+| Responsable Module 3 | Hamid |
+<h2><span>1. Présentation du projet</span></h2><p><span>Ce projet consiste à concevoir un système intelligent basé sur l'Internet des objets (IoT), capable de détecter la présence de fumée et d'envoyer une alerte à l'utilisateur.</span></p><p><span>Le système utilise un capteur MQ-2 connecté à un microcontrôleur ESP32. Les données sont transmises via Wi-Fi et MQTT vers une interface utilisateur.</span></p><h2><span>2. Objectifs</span></h2><ul><li><p><span>Détecter la présence de fumée.</span></p></li><li><p><span>Collecter les données du capteur.</span></p></li><li><p><span>Traiter les informations avec ESP32.</span></p></li><li><p><span>Transmettre les données via Wi-Fi et MQTT.</span></p></li><li><p><span>Afficher les alertes sur une interface.</span></p></li><li><p><span>Enregistrer les événements.</span></p></li></ul><h2><span>3. Architecture générale</span></h2><p><span>Capteur MQ-2 → ESP32 → Wi-Fi / MQTT → Interface utilisateur → Base de données</span></p><h2><span>4. Organisation de l'équipe</span></h2>
 Membre | Module | Responsabilité
 -- | -- | --
 Aymen | Module 1 | Capteur et acquisition
