@@ -137,6 +137,11 @@ Ce projet permet de mettre en pratique les technologies IoT, les réseaux sans f
 
 Le Wiki collaboratif permet aux trois membres de partager leurs connaissances, documenter leurs travaux, suivre les modifications et organiser la documentation technique du projet.
 
+[Consulter le Module 1 — Capteur et acquisition](./Module-1-Capteur)
+
+[Consulter le Module 2 — Communication IoT](./Module-2-Communication-IoT)
+
+[Consulter le Module 3 — Interface utilisateur](./Module-3-Interface-Utilisateur)
 ---
 
 **Équipe du projet : Aymen – Amine – Hamid**
