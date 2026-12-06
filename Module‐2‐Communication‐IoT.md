@@ -1,64 +1,13 @@
-Module 2 — Communication IoT
-Responsable : Amine
-Statut : En cours
-1. Présentation du module
-Ce module assure la communication entre l'ESP32 et le reste du système IoT. Il permet de transmettre les données récupérées par le capteur MQ-2 vers une interface utilisateur à travers un réseau Wi-Fi et le protocole MQTT.
-2. Objectifs
-Connecter l'ESP32 au réseau Wi-Fi.
-Utiliser le protocole MQTT pour transmettre les données.
-Envoyer les mesures vers un broker MQTT.
-Permettre à l'interface utilisateur de recevoir les données.
-3. Matériel et technologies utilisés
-Technologie
-Rôle
-ESP32
-Envoi des données
-Wi-Fi
-Connexion au réseau
-MQTT
-Protocole de communication
-Broker MQTT
-Réception et distribution des messages
-4. Fonctionnement
-L'ESP32 récupère les mesures du capteur MQ-2.
-Il se connecte au réseau Wi-Fi.
-Il établit une connexion avec le broker MQTT.
-Il publie les mesures dans un sujet MQTT (topic).
-L'interface utilisateur s'abonne à ce sujet pour recevoir les données.
-5. Architecture de communication
-Capteur MQ-2 → ESP32 → Wi-Fi → Broker MQTT → Interface utilisateur
-6. Entrées et sorties
-Entrées
-Sorties
-Mesures du capteur
-Messages MQTT
-Paramètres Wi-Fi
-Connexion réseau
-Données de l'ESP32
-Données disponibles pour l'interface
-7. Tests et validation
-Test
-Résultat attendu
-Résultat obtenu
-Connexion Wi-Fi
-ESP32 connecté au réseau
-À compléter
-Connexion MQTT
-ESP32 connecté au broker
-À compléter
-Publication MQTT
-Message reçu par le broker
-À compléter
-Réception des données
-Interface reçoit les mesures
-À compléter
-8. Difficultés rencontrées
-À compléter selon les problèmes réellement rencontrés.
-9. Améliorations possibles
-Ajouter une reconnexion automatique en cas de perte du Wi-Fi.
-Améliorer la fiabilité de la transmission.
-Ajouter une sécurité à la communication MQTT.
-10. Références
-Documentation officielle MQTT.
-Documentation ESP32.
-Documentation du broker MQTT utilisé.
+<html>
+<body>
+<!--StartFragment--><h1><span>Module 2 — Communication IoT</span></h1><p><strong><span>Responsable :</span></strong><span> Amine</span><br><strong><span>Statut :</span></strong><span> En cours</span></p><h2><span>1. Présentation du module</span></h2><p><span>Ce module assure la communication entre l'ESP32 et le reste du système IoT. Il permet de transmettre les données récupérées par le capteur MQ-2 vers une interface utilisateur à travers un réseau Wi-Fi et le protocole MQTT.</span></p><h2><span>2. Objectifs</span></h2><ul><li><p><span>Connecter l'ESP32 au réseau Wi-Fi.</span></p></li><li><p><span>Utiliser le protocole MQTT pour transmettre les données.</span></p></li><li><p><span>Envoyer les mesures vers un broker MQTT.</span></p></li><li><p><span>Permettre à l'interface utilisateur de recevoir les données.</span></p></li></ul><h2><span>3. Matériel et technologies utilisés</span></h2>
+Technologie | Rôle
+-- | --
+ESP32 | Envoi des données
+Wi-Fi | Connexion au réseau
+MQTT | Protocole de communication
+Broker MQTT | Réception et distribution des messages
+
+<h2><span>8. Difficultés rencontrées</span></h2><p><span>À compléter selon les problèmes réellement rencontrés.</span></p><h2><span>9. Améliorations possibles</span></h2><ul><li><p><span>Ajouter une reconnexion automatique en cas de perte du Wi-Fi.</span></p></li><li><p><span>Améliorer la fiabilité de la transmission.</span></p></li><li><p><span>Ajouter une sécurité à la communication MQTT.</span></p></li></ul><h2><span>10. Références</span></h2><ul><li><p><span>Documentation officielle MQTT.</span></p></li><li><p><span>Documentation ESP32.</span></p></li><li><p><span>Documentation du broker MQTT utilisé.</span></p></li></ul><!--EndFragment-->
+</body>
+</html>
