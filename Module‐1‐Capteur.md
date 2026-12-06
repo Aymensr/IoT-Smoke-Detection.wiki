@@ -1,13 +1,59 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Module 1 — Capteur et acquisition</span></h1><p><strong><span>Responsable :</span></strong><span> Aymen</span><br><strong><span>Statut :</span></strong><span> En cours</span></p><h2><span>1. Présentation du module</span></h2><p><span>Ce module permet de détecter la présence de fumée ou de certains gaz dans l'environnement à l'aide du capteur MQ-2. L'ESP32 récupère les informations envoyées par le capteur et les prépare pour leur transmission vers le système IoT.</span></p><h2><span>2. Objectifs</span></h2><ul><li><p><span>Détecter la présence de fumée ou de gaz.</span></p></li><li><p><span>Récupérer les données du capteur avec l'ESP32.</span></p></li><li><p><span>Transmettre les mesures au module de communication IoT.</span></p></li></ul><h2><span>3. Matériel et technologies utilisés</span></h2>
-Matériel | Rôle
--- | --
-Capteur MQ-2 | Détection de fumée et de gaz
-ESP32 | Lecture et traitement des données
-Breadboard | Réalisation du montage
-Fils de connexion | Connexion des composants
+# Module 1 — Capteur et acquisition
 
-<h2><span>7. Difficultés rencontrées</span></h2><p><span>À compléter selon les difficultés réellement rencontrées pendant le montage et la programmation.</span></p><h2><span>8. Améliorations possibles</span></h2><ul><li><p><span>Améliorer la précision de la détection.</span></p></li><li><p><span>Ajouter un seuil de déclenchement d'alerte.</span></p></li><li><p><span>Améliorer le traitement des mesures.</span></p></li></ul><h2><span>9. Références</span></h2><ul><li><p><span>Documentation du capteur MQ-2.</span></p></li><li><p><span>Documentation officielle de l'ESP32.</span></p></li></ul><!--EndFragment-->
-</body>
-</html>
+## 1. Objectif
+
+L'objectif de ce module est de détecter la présence de fumée et de gaz dans l'environnement à l'aide d'un capteur MQ-2 connecté à une carte ESP32.
+
+Ce module permet de mesurer le niveau de gaz et de fumée, puis de transmettre les valeurs mesurées au système.
+
+## 2. Matériel utilisé
+
+- Capteur MQ-2 : détection de fumée et de gaz.
+- Carte ESP32 : traitement des données du capteur.
+- Fils de connexion : liaison entre les composants.
+- Câble USB : alimentation et programmation de l'ESP32.
+
+## 3. Technologies utilisées
+
+- Arduino IDE : programmation de la carte ESP32.
+- Langage C/C++ : développement du programme.
+- Capteur MQ-2 : acquisition des données environnementales.
+
+## 4. Fonctionnement
+
+Le fonctionnement de ce module se déroule en plusieurs étapes :
+
+1. Le capteur MQ-2 détecte la présence de fumée ou de gaz.
+2. Il fournit une valeur analogique correspondant à la concentration détectée.
+3. L'ESP32 récupère cette valeur à travers une entrée analogique.
+4. Le programme traite la valeur mesurée.
+5. Les données sont préparées pour être transmises au module de communication IoT.
+
+## 5. Exemple de code
+
+```cpp
+#define MQ2_PIN 34
+
+void setup() {
+  Serial.begin(115200);
+}
+
+void loop() {
+  int valeur = analogRead(MQ2_PIN);
+
+  Serial.print("Valeur du capteur MQ-2 : ");
+  Serial.println(valeur);
+
+  delay(1000);
+}
+```
+
+## 6. Résultat attendu
+
+Le capteur permet de récupérer régulièrement des mesures liées à la présence de fumée ou de gaz.
+
+Les valeurs sont affichées sur le moniteur série de l'IDE Arduino et peuvent ensuite être transmises au système IoT.
+
+## 7. Conclusion
+
+Ce module constitue la première partie du système de détection de fumée. Il assure l'acquisition des données nécessaires au fonctionnement global du projet.
