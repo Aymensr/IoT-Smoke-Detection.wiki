@@ -86,7 +86,7 @@ Chaque élément possède un rôle précis dans la collecte, la transmission et 
 
 Ce module assure la détection de fumée à l'aide du capteur MQ-2 et la récupération des données par l'ESP32.
 
-[Consulter le Module 1 — Capteur et acquisition](Module-1-Capteur)
+[le Module 1 — Capteur et acquisition](Module-1-Capteur)
 
 ### Module 2 — Communication IoT
 
@@ -94,7 +94,7 @@ Ce module assure la détection de fumée à l'aide du capteur MQ-2 et la récup�
 
 Ce module assure la transmission des données entre l'ESP32 et le système IoT à travers Wi-Fi et MQTT.
 
-[Consulter le Module 2 — Communication IoT](Module-2-Communication-IoT)
+[le Module 2 — Communication IoT](Module-2-Communication-IoT)
 
 ### Module 3 — Interface utilisateur
 
@@ -102,7 +102,7 @@ Ce module assure la transmission des données entre l'ESP32 et le système IoT �
 
 Ce module permet de visualiser les données reçues et d'afficher les alertes à l'utilisateur.
 
-[Consulter le Module 3 — Interface utilisateur](Module-3-Interface-Utilisateur)
+[le Module 3 — Interface utilisateur](Module-3-Interface-Utilisateur)
 
 ---
 
